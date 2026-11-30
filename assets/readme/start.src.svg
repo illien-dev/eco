@@ -64,7 +64,7 @@ mark      #C4F03A #151515
 <!-- the session where you install it -->
 <g data-kit="terminal"><rect x="64" y="176" width="560" height="256" rx="12" fill="$panel" stroke="$line" stroke-width="1.5"/><path d="M64 206H624" stroke="$line" stroke-width="1.5"/><circle cx="84" cy="191" r="5" fill="$line"/><circle cx="100" cy="191" r="5" fill="$line"/><circle cx="116" cy="191" r="5" fill="$line"/><text x="344" y="196" class="m" font-size="14" fill="$muted" text-anchor="middle">Claude Code</text></g>
 <text x="88" y="246" class="m" font-size="16" fill="$accent">&gt;</text>
-<text x="108" y="246" class="m" font-size="16" fill="$ink">/plugin marketplace add ilien-dev/eco</text>
+<text x="108" y="246" class="m" font-size="16" fill="$ink">/plugin marketplace add illien-dev/eco</text>
 <g clip-path="url(#l1)"><rect class="t1" x="464" y="228" width="364" height="24" fill="$panel"/></g>
 <g clip-path="url(#term)"><g class="tick1"><g transform="translate(576 226)" data-asset="ph:check-fat-fill" data-icon="done"><g transform="scale(0.109375)" color="$accent"><path fill="$accent" d="m243.31 90.91l-128.4 128.4a16 16 0 0 1-22.62 0l-71.62-72a16 16 0 0 1 0-22.61l20-20a16 16 0 0 1 22.58 0L104 144.22l96.76-95.57a16 16 0 0 1 22.59 0l19.95 19.54a16 16 0 0 1 .01 22.72"/></g></g></g></g>
 <text x="88" y="290" class="m" font-size="16" fill="$accent">&gt;</text>

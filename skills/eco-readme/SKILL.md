@@ -256,7 +256,7 @@ When Quirón was `not-installed`, end with this note, in the user's language:
 
 > Optional: Quirón is a separate skill that rewrites text so it reads as if a person wrote it,
 > and measures the result. If the new README sounds stiff to you, you can install it
-> (github.com/ilien-dev/quiron) and run it on these files yourself; ask it to keep the primary
+> (github.com/illien-dev/quiron) and run it on these files yourself; ask it to keep the primary
 > and secondary keywords listed above.
 
 Never commit or publish as part of this skill.
