@@ -25,7 +25,7 @@ Every run goes through these steps:
    works every page toward 100 in performance, accessibility, best practices and SEO. Fixes you
    would not notice it makes on its own; anything that changes how the site looks or behaves,
    such as removing an animation or changing a color, it asks you first.
-6. **Asks whether to run [Quirón](https://github.com/ilien-dev/quiron)**, a humanizer, on the new
+6. **Asks whether to run [Quirón](https://github.com/illien-dev/quiron)**, a humanizer, on the new
    text, when you have it installed. Eco never installs it; if you do not have it, the closing
    message tells you what it does so you can try it on your own.
 7. **Checks that nothing broke**: every keyword placement, internal link and anchor survives the

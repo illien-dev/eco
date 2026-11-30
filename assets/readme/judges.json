@@ -38,13 +38,13 @@
   "picture:start.src.svg": {
     "sha": "619b4079cdac8f3c",
     "pass": true,
-    "answer": "Installing the tool as a Claude Code plugin and how it is started: by its own commands, not by a plain request. An empty Claude Code prompt; '/plugin marketplace add ilien-dev/eco' is typed and ticked; '/plugin ins...' is typed out to '/plugin install eco@eco' and ticked; on the right 'in your project': '\"improve my SEO\"' gets an X and 'nothing', then '/eco:eco-readme' appears with a check 'Eco runs on a README', then '/eco:eco-site' with a check 'Eco runs on a website'. The loop repeats; the final frame shows all of it done.",
+    "answer": "Installing the tool as a Claude Code plugin and how it is started: by its own commands, not by a plain request. An empty Claude Code prompt; '/plugin marketplace add illien-dev/eco' is typed and ticked; '/plugin ins...' is typed out to '/plugin install eco@eco' and ticked; on the right 'in your project': '\"improve my SEO\"' gets an X and 'nothing', then '/eco:eco-readme' appears with a check 'Eco runs on a README', then '/eco:eco-site' with a check 'Eco runs on a website'. The loop repeats; the final frame shows all of it done.",
     "why": "Blind judge saw the two install commands, saw that 'improve my SEO' does nothing, and saw /eco:eco-readme and /eco:eco-site start Eco."
   },
   "section:How do I start?": {
     "sha": "090774f1c35c9a12",
     "pass": true,
-    "answer": "In Claude Code, add the marketplace and install the plugin with two /plugin commands. Then open your project and type `/eco:eco-readme` for a README or `/eco:eco-site` for a website. Agents that use npx skills type `/eco-readme` or `/eco-site` instead. Saying 'improve my SEO' in plain words won't start Eco, because a run takes a while and changes your text. With other agents you install through `npx skills add ilien-dev/eco`, and eco-site needs Node.js 18+.",
+    "answer": "In Claude Code, add the marketplace and install the plugin with two /plugin commands. Then open your project and type `/eco:eco-readme` for a README or `/eco:eco-site` for a website. Agents that use npx skills type `/eco-readme` or `/eco-site` instead. Saying 'improve my SEO' in plain words won't start Eco, because a run takes a while and changes your text. With other agents you install through `npx skills add illien-dev/eco`, and eco-site needs Node.js 18+.",
     "why": "Reader understood the two /plugin commands, that Eco starts only by typing its own commands, and which command is for a README and which for a website."
   },
   "icon:hero.src.svg#1": {

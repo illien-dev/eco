@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude_Code-plugin-151515?style=flat-square" alt="Claude Code plugin">
-  <img src="https://img.shields.io/github/v/release/ilien-dev/eco?style=flat-square&color=151515&label=version" alt="Latest version">
+  <img src="https://img.shields.io/github/v/release/illien-dev/eco?style=flat-square&color=151515&label=version" alt="Latest version">
   <img src="https://img.shields.io/badge/license-MIT-151515?style=flat-square" alt="MIT license">
 </p>
 
@@ -96,7 +96,7 @@ details are in [docs/measuring-results.md](docs/measuring-results.md).
 In Claude Code, as a plugin:
 
 ```text
-/plugin marketplace add ilien-dev/eco
+/plugin marketplace add illien-dev/eco
 /plugin install eco@eco
 ```
 
@@ -114,7 +114,7 @@ Then open your project and type the command:
 <details><summary><b>Other agents, with npx skills</b></summary>
 
 ```bash
-npx skills add ilien-dev/eco
+npx skills add illien-dev/eco
 ```
 
 `eco-site` also needs Node.js 18 or newer.

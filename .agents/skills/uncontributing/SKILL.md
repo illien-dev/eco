@@ -1,6 +1,6 @@
 ---
 name: uncontributing
-description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Eco repository (ilien-dev/eco), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles that decide the version, the short PR format, measured changes, screenshots) and checks the result with .github/scripts/check-pr.cjs.
+description: Use before opening an issue, creating a branch, committing for a pull request, or writing a pull request title or description in the Eco repository (illien-dev/eco), even when the user only says "open a PR", "send this upstream" or "make a branch". Walks through CONTRIBUTING.md (one change per PR, <type>/ branch names, Conventional Commit titles that decide the version, the short PR format, measured changes, screenshots) and checks the result with .github/scripts/check-pr.cjs.
 ---
 
 # Contributing to Eco
@@ -14,8 +14,8 @@ out the difference. The check script decides, not this text: run it.
 - Eco finds the words people search for and puts them where search engines read them, in your own README or website, and proves each step with a script. If the change does not serve that, say so and stop: it will be rejected.
 - Search before writing anything:
   ```
-  gh pr list --repo ilien-dev/eco --state all --search "<keywords>"
-  gh issue list --repo ilien-dev/eco --state all --search "<keywords>"
+  gh pr list --repo illien-dev/eco --state all --search "<keywords>"
+  gh issue list --repo illien-dev/eco --state all --search "<keywords>"
   ```
   If a PR or issue already covers it, report it to the user instead of duplicating it.
 
